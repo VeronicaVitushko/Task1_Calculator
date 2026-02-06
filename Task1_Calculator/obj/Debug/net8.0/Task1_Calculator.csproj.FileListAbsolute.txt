@@ -1,0 +1,14 @@
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\bin\Debug\net8.0\Task1_Calculator.exe
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\bin\Debug\net8.0\Task1_Calculator.deps.json
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\bin\Debug\net8.0\Task1_Calculator.runtimeconfig.json
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\bin\Debug\net8.0\Task1_Calculator.dll
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\bin\Debug\net8.0\Task1_Calculator.pdb
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\Task1_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\Task1_Calculator.AssemblyInfoInputs.cache
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\Task1_Calculator.AssemblyInfo.cs
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\Task1_Calculator.csproj.CoreCompileInputs.cache
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\Task1_Calculator.dll
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\refint\Task1_Calculator.dll
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\Task1_Calculator.pdb
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\Task1_Calculator.genruntimeconfig.cache
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task1_Calculator\obj\Debug\net8.0\ref\Task1_Calculator.dll
